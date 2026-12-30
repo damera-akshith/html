@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FreshMart - Online Grocery Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5fff2;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: white;
+            padding: 18px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #228B22;
+        }
+
+        .logo span {
+            color: orange;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 15px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: green;
+        }
+
+        /* Buttons */
+        .buttons button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-left: 8px;
+        }
+
+        .login {
+            background-color: white;
+            border: 2px solid green !important;
+            color: green;
+        }
+
+        .register {
+            background-color: green;
+            color: white;
+        }
+
+        .buttons button:hover {
+            opacity: 0.8;
+        }
+
+        /* Main Section */
+        .main {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 70px 50px;
+            min-height: 450px;
+        }
+
+        .content {
+            max-width: 500px;
+        }
+
+        .content h1 {
+            font-size: 45px;
+            color: #228B22;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .shop {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .shop:hover {
+            background-color: darkorange;
+        }
+
+        .main img {
+            width: 380px;
+            border-radius: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #228B22;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            🛒 Fresh<span>Mart</span>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="buttons">
+            <button class="login">Login</button>
+            <button class="register">Register</button>
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <section class="main">
+
+        <div class="content">
+
+            <h1>Fresh Groceries Delivered to Your Door!</h1>
+
+            <p>
+                Welcome to FreshMart! Get fresh fruits,
+                vegetables, dairy products and daily essentials
+                at the best prices. Shop online and enjoy
+                convenient home delivery.
+            </p>
+
+            <button class="shop">Shop Now</button>
+
+        </div>
+
+        <div>
+            <img
+            src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600"
+            alt="Fresh fruits and vegetables">
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 FreshMart. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
