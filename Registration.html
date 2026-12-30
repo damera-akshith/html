@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #eaf5ed;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 15px;
+        }
+
+        h1 {
+            color: #176b3a;
+            margin-bottom: 20px;
+        }
+
+        #myform {
+            width: 100%;
+            max-width: 450px;
+            padding: 30px;
+            border-radius: 15px;
+            background-color: white;
+            border-top: 6px solid #f28c28;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+        }
+
+        #myform h2 {
+            text-align: center;
+            color: #176b3a;
+            margin-bottom: 25px;
+        }
+
+        #myform section {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            color: #245c3b;
+            margin-bottom: 7px;
+        }
+
+        #myform input,
+        #myform textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #b8d5c1;
+            border-radius: 7px;
+            outline: none;
+            font-size: 14px;
+            background-color: #f9fcfa;
+        }
+
+        #myform input:focus,
+        #myform textarea:focus {
+            border-color: #218c50;
+            box-shadow: 0 0 5px rgba(33,140,80,0.2);
+        }
+
+        .address {
+            height: 80px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background-color: #f28c28;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #dc7413;
+        }
+
+        #message {
+            text-align: center;
+            margin-top: 15px;
+            color: #176b3a;
+        }
+
+        @media (max-width: 480px) {
+            #myform {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Registration</h1>
+
+    <main>
+        <form id="myform">
+
+            <h2>Create Your Account</h2>
+
+            <section>
+                <label for="name">Name:</label>
+                <input type="text" id="name"
+                    placeholder="Enter your username">
+            </section>
+
+            <section>
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                    placeholder="Enter email ID">
+            </section>
+
+            <section>
+                <label for="pass">Password:</label>
+                <input type="password" id="pass"
+                    placeholder="Enter password">
+            </section>
+
+            <section>
+                <label for="address">Address:</label>
+                <textarea id="address" class="address"
+                    placeholder="Enter your address"></textarea>
+            </section>
+
+            <section>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter phone number">
+            </section>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </main>
+
+</body>
+</html>
